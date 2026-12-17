@@ -1,5 +1,7 @@
 config:
   default: true
+  MD041:
+    allow_preamble: true
   MD013:
     line_length: 100
     tables: false
